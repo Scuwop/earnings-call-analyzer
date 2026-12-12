@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #07141c;
+  --bg-raised: #102431;
+  --fg: #e7eef2;
+  --muted: #9aafbc;
+  --border: #234052;
+  --accent: #1fa97a;
+  --accent-fill: #0c6b49;
+  --on-accent: #f3fff8;
+  --gold: #e2c27a;
+  --coral: #e39b86;
+  color-scheme: dark;
+}
+
+:root.light-mode {
+  --bg: #f3efe4;
+  --bg-raised: #fffdf8;
+  --fg: #14202a;
+  --muted: #4e6270;
+  --border: #d9d0c0;
+  --accent: #0c7a56;
+  --accent-fill: #0c6b49;
+  --on-accent: #f3fff8;
+  --gold: #8a5a12;
+  --coral: #9a3d2f;
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-raised: var(--bg-raised);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-fill: var(--accent-fill);
+  --color-on-accent: var(--on-accent);
+  --color-gold: var(--gold);
+  --color-coral: var(--coral);
+  --font-sans: var(--font-outfit), "Segoe UI", sans-serif;
+  --font-display: var(--font-fraunces), Georgia, serif;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+}
+
+.desk-card {
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 1.15rem 1.2rem 1.25rem;
+}
+
+.jm-link {
+  color: var(--fg);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+}
+
+.jm-link:hover {
+  color: var(--accent);
+}
+
+.quote {
+  border-left: 2px solid var(--accent);
+  padding-left: 0.85rem;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+
+.quote-risk {
+  border-left-color: var(--coral);
+}

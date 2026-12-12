@@ -1,0 +1,20 @@
+{
+  "filingDocs": {
+    "format-files": {
+      "files": [
+        { "type": "8-K", "doc": "a.htm", "doc-href": "https://www.sec.gov/example/a.htm", "desc": "8-K" },
+        { "type": "EX-99.2", "doc": "remarks.htm", "doc-href": "https://www.sec.gov/example/remarks.htm", "desc": "Prepared remarks" },
+        { "type": "EX-99.1", "doc": "release.htm", "doc-href": "https://www.sec.gov/example/release.htm", "desc": "EX-99.1" },
+        { "type": "GRAPHIC", "doc": "logo.jpg", "doc-href": "https://www.sec.gov/example/logo.jpg", "desc": "logo" },
+        {
+          "file": {
+            "type": "EX-101.SCH",
+            "doc": "x.xsd",
+            "doc-href": "https://www.sec.gov/example/x.xsd",
+            "desc": "schema"
+          }
+        }
+      ]
+    }
+  }
+}
